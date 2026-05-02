@@ -13,8 +13,8 @@ Modern glass UI
 HTML
 CSS
 JavaScript (Canvas API)
-📸 Preview
-image
+📸 Preview 
+<img width="1899" height="970" alt="image" src="https://github.com/user-attachments/assets/1952c5bc-db01-42ed-9d76-4222ec098ae0" />
 ▶️ How to Run
 Open index.html in browser
 
